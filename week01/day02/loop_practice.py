@@ -25,3 +25,4 @@ for a in range(1, 10):          # 外层控制行
     for b in range(1, a + 1):   # 内层控制列，第 a 行打印 a 个式子
         line += f"{b}x{a}={a * b:<2}  "
     print(line)
+
