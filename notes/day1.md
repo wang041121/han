@@ -131,3 +131,4 @@ git push origin main
 - `git rm -r --cached venv` 报 `pathspec did not match`：Git 本来就没追踪这个目录，直接跳过
 - `push` 时报 `Connection was reset`：是网络问题不是操作错了，先重试，代码不会丢
 - 配了 `.gitignore` 但文件还是被跟踪：因为之前已经 `git add` 过，要先用 `git rm --cached` 解除追踪
+
